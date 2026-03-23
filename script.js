@@ -1,0 +1,1 @@
+function callNow(){window.location.href='tel:7499740529';}

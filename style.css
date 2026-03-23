@@ -1,0 +1,15 @@
+body{margin:0;font-family:Arial;background:#f8fafc}
+.header{display:flex;justify-content:space-between;align-items:center;padding:15px;background:#0a1f2d;color:#fff}
+.header nav a{color:#fff;margin:0 10px;text-decoration:none}
+.hero{background:linear-gradient(#0ea5e9,#0284c7);color:#fff;text-align:center;padding:80px}
+.hero button{padding:10px 20px;border:none;background:#fff;color:#0284c7;border-radius:5px}
+.section{padding:50px;text-align:center}
+.grid{display:flex;flex-wrap:wrap;justify-content:center}
+.card{background:#fff;margin:10px;padding:25px;width:220px;border-radius:10px;box-shadow:0 4px 10px rgba(0,0,0,0.1)}
+.whatsapp{position:fixed;bottom:20px;right:20px;background:#25D366;color:#fff;padding:15px;border-radius:50%;font-size:20px;text-decoration:none}
+footer{background:#0a1f2d;color:#fff;text-align:center;padding:15px}
+
+@media(max-width:768px){
+.header{flex-direction:column}
+.grid{flex-direction:column;align-items:center}
+}
